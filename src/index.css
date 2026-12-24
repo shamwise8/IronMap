@@ -1,30 +1,29 @@
 :root {
   color-scheme: dark;
-  --bg: #0f0f0f;
-  --raised: #181818;
-  --line: #2e2e2e;
-  --ink: #f5f4f0;
-  --soft: #b4b2ad;
+  --bg: #08080a;
+  --raised: #121215;
+  --ink: #f4f3f1;
+  --soft: #a9a8ad;
+  --line: #29292d;
   --red: #e8311a;
-  --bone: #f1efe9;
-  --black: #0f0f0f;
-  --display: 'Roboto Condensed', 'Arial Narrow', sans-serif;
+  --wrap: min(100vw - 48px, 1200px);
+  --display: 'Host Grotesk Variable', system-ui, sans-serif;
 }
 
 * { box-sizing: border-box; min-width: 0; margin: 0; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 64px; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
 
 body {
   background: var(--bg);
   color: var(--ink);
-  font: 17px/1.55 Inter, system-ui, sans-serif;
+  font: 450 18px/1.5 var(--display);
   -webkit-font-smoothing: antialiased;
   overflow-x: clip;
 }
 
 img, video { display: block; max-width: 100%; }
-a { color: inherit; }
+a { color: inherit; text-underline-offset: 3px; }
 ul { list-style: none; padding: 0; }
 
 :focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
