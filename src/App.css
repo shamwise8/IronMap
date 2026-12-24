@@ -18,8 +18,9 @@ h3 { font-size: 20px; font-weight: 600; letter-spacing: -0.015em; line-height: 1
 .btn { padding: 9px 17px; border-radius: 10px; background: var(--ink); color: #08080a; font-size: 16px; font-weight: 600; text-decoration: none; white-space: nowrap; }
 .burger { display: none; width: 44px; height: 44px; padding: 10px; border: 0; background: none; color: inherit; }
 
-.stores { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-.stores img { height: 50px; width: auto; }
+/* Store badges: official artwork as supplied, with a quarter of their height kept clear around them */
+.stores { --badge: 50px; display: flex; flex-wrap: wrap; gap: calc(var(--badge) / 4); margin-top: 34px; }
+.stores img { height: var(--badge); width: auto; }
 
 /* Devices: a rendered picture with live screens on the glass */
 .stage { position: relative; width: 100%; }
@@ -85,7 +86,7 @@ cite { display: block; margin-top: 18px; font-style: normal; font-size: 16px; co
 .plans li { padding-block: 11px; border-top: 1px solid var(--line); }
 .plans .fine { margin-top: 18px; }
 
-.end img { margin: 0 auto 28px; border-radius: 26px; }
+.end > img { margin: 0 auto 28px; border-radius: 26px; }
 
 footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; padding-block: 32px; border-top: 1px solid var(--line); font-size: 15px; color: var(--soft); }
 footer .brand { color: var(--ink); font-size: 16px; }
@@ -124,8 +125,10 @@ footer nav a:hover { color: var(--ink); }
 
 @media (max-width: 640px) {
   .pair, .plans { grid-template-columns: minmax(0, 1fr); gap: 64px; }
-  .stores { gap: 10px; }
-  .stores img { height: 46px; }
-  .center .stores { gap: 10px; }
+  .stores { --badge: 46px; }
   footer { flex-direction: column; align-items: flex-start; }
+}
+
+@media (max-width: 380px) {
+  .stores { --badge: 44px; }
 }
