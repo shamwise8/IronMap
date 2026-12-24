@@ -346,7 +346,7 @@
   <div class="hero">
     <div class="hero-eyebrow">Legal</div>
     <h1>Privacy Policy</h1>
-    <div class="hero-meta">Effective date: March 2026 &nbsp;·&nbsp; Last updated: August 2026</div>
+    <div class="hero-meta">Effective date: March 2026 &nbsp;·&nbsp; Last updated: December 2026</div>
   </div>
 
   <div class="container">
@@ -357,15 +357,14 @@
       <h2>Overview</h2>
       <p>IronMap ("we", "our", or "the app") is a gym training and daily habit tracking app. We are committed to protecting your privacy. This policy explains what data we collect, how we use it, and your rights.</p>
       <div class="highlight">
-        <strong>The short version:</strong> IronMap stores your gym data locally on your device. We do not require an account. We do not sell your data. We do not run ads. Core training features work without an internet connection. Two features send data off your device when you use them: communities (your check-ins) and the AI Coach (the training data needed to answer you).
-      </div>
+        <strong>The short version:</strong> IronMap stores your gym data locally on your device. We do not require an account. We do not sell your data. We do not run ads. Core training features work without an internet connection. Two features send your training or check-in data to our server when you use them: communities (your check-ins, posts and finished workouts) and the AI features (the training data needed to answer you). The AI features ask your permission first.</div>
     </div>
 
     <!-- 02 DATA WE COLLECT -->
     <div class="section">
       <div class="section-number">02</div>
       <h2>Data We Collect</h2>
-      <p>IronMap collects the minimal data needed to provide its features. All data is stored locally on your device using AsyncStorage unless you use a feature that sends data off your device (communities, the AI Coach, or Pro purchases).</p>
+      <p>IronMap collects the minimal data needed to provide its features. Your data is stored on your device. On iPhone, a backup copy is kept in your own iCloud account, which we cannot see. Data reaches our server only in the cases listed below.</p>
 
       <div class="data-table">
         <div class="data-table-row header">
@@ -375,33 +374,33 @@
         </div>
         <div class="data-table-row">
           <div class="data-cell">Device ID (UUID)</div>
-          <div class="data-cell">Local device</div>
-          <div class="data-cell">Anonymous identity for community features</div>
+          <div class="data-cell">Your device, your iCloud, and our server (Supabase)</div>
+          <div class="data-cell">A random ID made by the app. Registered when the app starts, to recognize this device for communities and AI limits. It is not your phone's hardware ID.</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Display name</div>
-          <div class="data-cell">Local device</div>
-          <div class="data-cell">Shown to community members you choose to join</div>
+          <div class="data-cell">Your device and iCloud; Supabase if you join a community</div>
+          <div class="data-cell">Shown to members of communities you join</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Workout logs</div>
-          <div class="data-cell">Local device; sent with AI Coach requests when you use the coach</div>
-          <div class="data-cell">Progressive overload tracking, personal records, coach answers</div>
+          <div class="data-cell">Your device and iCloud; sent when you use an AI feature. If you are in a community, the name and total weight of finished workouts are shared there</div>
+          <div class="data-cell">Progress tracking, records, AI answers, community feed</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Daily check-ins</div>
-          <div class="data-cell">Local + Supabase (if in community)</div>
-          <div class="data-cell">Streak tracking, community accountability</div>
+          <div class="data-cell">Your device; Supabase if you are in a community</div>
+          <div class="data-cell">Streaks and the community feed</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Gym & equipment</div>
-          <div class="data-cell">Local device</div>
-          <div class="data-cell">Filter exercises to your gym's equipment</div>
+          <div class="data-cell">Your device and iCloud; sent when you use an AI feature</div>
+          <div class="data-cell">Filtering exercises to your equipment, AI answers</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Body weight &amp; profile (age bracket, training goal)</div>
-          <div class="data-cell">Local device; sent with AI Coach requests when relevant</div>
-          <div class="data-cell">Suggestions, volume scaling, coach answers</div>
+          <div class="data-cell">Your device and iCloud; sent when you use an AI feature</div>
+          <div class="data-cell">Suggestions, volume scaling, AI answers</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Heart rate (Apple Watch)</div>
@@ -410,13 +409,23 @@
         </div>
         <div class="data-table-row">
           <div class="data-cell">Coach messages</div>
-          <div class="data-cell">Sent to our backend + AI provider when you use the coach</div>
-          <div class="data-cell">Generating coach replies; not stored on our servers</div>
+          <div class="data-cell">Sent to our server and Anthropic when you use an AI feature</div>
+          <div class="data-cell">Generating replies; not stored on our server</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Coach usage counts</div>
           <div class="data-cell">Supabase</div>
-          <div class="data-cell">Enforcing fair-use limits (calls per week per device)</div>
+          <div class="data-cell">Enforcing fair-use limits</div>
+        </div>
+        <div class="data-table-row">
+          <div class="data-cell">Community posts</div>
+          <div class="data-cell">Supabase</div>
+          <div class="data-cell">Shown to members of that community</div>
+        </div>
+        <div class="data-table-row">
+          <div class="data-cell">Reports you send</div>
+          <div class="data-cell">Supabase</div>
+          <div class="data-cell">The post or person you reported, your reason and your device ID, so we can act on it</div>
         </div>
         <div class="data-table-row">
           <div class="data-cell">Purchase history</div>
@@ -425,7 +434,7 @@
         </div>
       </div>
 
-      <p>We do not collect your name, email address, phone number, location, payment information, or any other personally identifiable information for core app features.</p>
+      <p>We do not ask for your real name, email address, phone number or location, and we never see your payment details. A display name is only needed for communities and can be anything you like.</p>
     </div>
 
     <!-- 03 COMMUNITY FEATURES -->
@@ -436,25 +445,34 @@
       <ul>
         <li>Your anonymous device ID</li>
         <li>Your chosen display name</li>
-        <li>Your daily check-in completion data (items completed, streak count)</li>
+        <li>Your daily check-in data (items and amounts completed, streak count, time finished)</li>
+        <li>When you finish a workout: its name, the total weight lifted and the time</li>
         <li>Optional short posts you choose to share with the community</li>
       </ul>
-      <p>This data is associated with your device ID only — not your name, email, or any other identity. Other community members can see your display name, streak, and check-in completion status.</p>
+      <p>This data is associated with your device ID only — not your name, email, or any other identity. Other community members can see all of it except your device ID. Please don't post anything you would want to keep private.</p>
+      <p><strong>Safety.</strong> Posts and names are checked against a list of abusive words. You can report a post or person, and block anyone. Reports are stored on our server, reviewed by us, and never shown to the person reported. Your block list stays on your device.</p>
       <div class="highlight">
-        <strong>Community data is voluntary.</strong> You can use all workout tracking and personal check-in features without joining any community. Leaving a community removes your data from the community feed.
+        <strong>Community data is voluntary.</strong> You can use all workout tracking and personal check-in features without joining any community. Leaving a community deletes your check-ins, posts and membership for that community from our server.
       </div>
     </div>
 
     <!-- 04 AI COACH -->
     <div class="section">
       <div class="section-number">04</div>
-      <h2>AI Coach</h2>
-      <p>When you send the coach a message, IronMap builds the smallest slice of your training data needed to answer it — which can include your logged workout history, personal records, per-exercise effort ratings, training goal, body weight, age bracket, gym equipment, and recovery data you log (including self-reported condition ratings) — and sends it, with your message, to our backend and on to Anthropic, the AI provider that generates the reply.</p>
+      <h2>AI Coach and AI Program Tools</h2>
+      <p>The AI features are the coach, AI program import and the AI program builder. Before the first use, IronMap asks your permission. Nothing is sent to them until you tap Allow, and you can turn sharing off at any time in More → Settings.</p>
+      <p>When you use one, IronMap sends data to our server, which passes it to Anthropic, the AI provider that writes the reply:</p>
       <ul>
-        <li>Data is sent only when you actively use the coach — never in the background.</li>
+        <li><strong>Coach:</strong> your message and recent conversation, your logged workouts (up to about the last 60 sessions in detail, plus all-time totals and records), your program, effort ratings, training goal, body weight, age bracket, experience, gym and equipment, streaks, and recovery information you log.</li>
+        <li><strong>AI import:</strong> the program text you paste.</li>
+        <li><strong>AI builder:</strong> what you type, your equipment, training goal, sessions per week and weight unit.</li>
+      </ul>
+      <p>Your display name, community data, photos and Apple Health heart rate are not sent.</p>
+      <ul>
+        <li>Data is sent only when you use an AI feature. Opening the coach also checks how many calls you have left; that check carries no training data.</li>
         <li>Per Anthropic's commercial API terms, your data is not used to train AI models. Anthropic may retain API inputs briefly (up to ~30 days) for abuse monitoring.</li>
         <li>We do not store your chat transcripts on our servers. Transcripts live on your device; sharing one with us (feedback export) is always your action.</li>
-        <li>We store per-device usage counts to enforce the coach's fair-use limits.</li>
+        <li>We store usage counts to enforce fair-use limits.</li>
       </ul>
     </div>
 
@@ -487,8 +505,9 @@
       <p>We do not sell, rent, or share your personal data with third parties for advertising or marketing purposes.</p>
       <p>We use the following third-party services:</p>
       <ul>
-        <li><strong>Supabase</strong> — backend for community features, the AI Coach relay, and coach usage limits.</li>
-        <li><strong>Anthropic</strong> — AI provider that generates coach replies (see AI Coach).</li>
+        <li><strong>Supabase</strong> — hosts our server: device registration, communities, reports, the AI relay and usage limits.</li>
+        <li><strong>Anthropic</strong> — AI provider for the coach, AI import and AI builder.</li>
+        <li><strong>Apple iCloud</strong> — keeps your private backup on iPhone. We have no access to it.</li>
         <li><strong>RevenueCat</strong> — purchase validation for Pro (see Purchases).</li>
       </ul>
       <p>We do not use analytics SDKs, advertising networks, or third-party tracking.</p>
@@ -498,9 +517,10 @@
     <div class="section">
       <div class="section-number">08</div>
       <h2>Data Retention & Deletion</h2>
-      <p>Local data (workout logs, check-ins, settings) is stored on your device and remains until you delete the app or use the "Delete all data" option in Settings.</p>
-      <p>Community data on our servers is retained while you are a member of a community. When you leave a community, your check-in data for that community is removed from the feed. You can request full deletion of all server-side data associated with your device ID by contacting us.</p>
-      <p>Coach usage counts are retained as rolling aggregates. The "Delete all data" option in Settings, or a deletion request by email, removes all server-side data associated with your device ID, including coach usage records.</p>
+      <p>Your data stays on your device and in your iCloud backup until you use <strong>More → Settings → Delete all data</strong>. Deleting the app removes the copy on your device but not the iCloud backup, which lets you restore after a reinstall.</p>
+      <p>"Delete all data" erases your data from your device, your iCloud backup and our server, including your check-ins, posts and community memberships. Workouts already saved in Apple Health stay there and can be deleted in the Health app.</p>
+      <p>Two things remain on our server: AI usage counts, with nothing left to link them to your device, and reports about abuse, without your device ID if you sent them.</p>
+      <p>Older app versions don't delete server data themselves. You can also email us your Device ID (shown in More → Settings) and we will delete it for you.</p>
     </div>
 
     <!-- 09 CHILDREN -->
