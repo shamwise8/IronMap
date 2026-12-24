@@ -24,7 +24,7 @@ const FREE = [
   '150+ exercises and 6 ready-made programs',
   'Swaps that match your equipment',
   'Muscle map and form guides',
-  'AI Coach (beta), with a weekly limit',
+  'AI Coach, with a weekly limit',
   'Paste any program',
   'Personal records, estimated 1RM and plate calculator',
   'Apple Watch app and Dynamic Island rest timer',
@@ -182,7 +182,7 @@ export default function App() {
             </p>
             <Phone shot={SHOTS.front} clip={clip('coach')} label="Asking the Coach to cut a workout down to 30 minutes" />
             <p className="fine">
-              The Coach is in beta and asks before it sends your training data to our AI provider.{' '}
+              The Coach uses an AI provider. It asks your permission before it sends any training data.{' '}
               <a href="/privacy">How your data is used</a>
             </p>
           </article>
