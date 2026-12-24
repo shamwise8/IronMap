@@ -280,7 +280,6 @@ export default function App() {
             <img src={mark} alt="" width="180" height="160" loading="lazy" />
             <h2>Map your program to your gym.</h2>
             <Stores />
-            <p className="fine">New features reach iPhone first.</p>
           </div>
         </section>
       </main>
