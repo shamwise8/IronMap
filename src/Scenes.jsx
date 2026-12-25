@@ -4,8 +4,8 @@ import { usePlayback } from './usePlayback.js'
 
 // When the rest timer ticks in the "set" recording, in seconds, so the Watch can follow the phone.
 const LOGGED = [
-  { at: 2.6, ticks: [3.03, 3.57, 3.87, 4.4, 4.9, 5.4, 5.87] },
-  { at: 6.1, ticks: [6.57, 6.9, 7.27, 7.8, 8.2, 8.63, 9.13, 9.57, 10.03, 10.53] },
+  { at: 2.6, ticks: [3.43, 4.27, 5.07, 5.93] },
+  { at: 6.1, ticks: [6.9, 7.73, 8.53, 9.37, 10.2] },
 ]
 
 function atPhoneTime(t) {
