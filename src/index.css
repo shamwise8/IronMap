@@ -1,20 +1,33 @@
 :root {
-  font-family: system-ui, -apple-system, Avenir, Helvetica, Arial, sans-serif;
-  line-height: 1.5;
-  font-weight: 400;
-  color: #F5F5F5;
-  background-color: #0A0A0A;
-  font-synthesis: none;
-  text-rendering: optimizeLegibility;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  color-scheme: dark;
+  --bg: #08080a;
+  --raised: #121215;
+  --ink: #f4f3f1;
+  --soft: #a9a8ad;
+  --line: #29292d;
+  --red: #e8311a;
+  --wrap: min(100vw - 48px, 1200px);
+  --display: 'Host Grotesk Variable', system-ui, sans-serif;
 }
 
-* { box-sizing: border-box; }
+* { box-sizing: border-box; min-width: 0; margin: 0; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; -webkit-text-size-adjust: 100%; }
 
 body {
-  margin: 0;
-  min-width: 320px;
+  background: var(--bg);
+  color: var(--ink);
+  font: 450 18px/1.5 var(--display);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
 }
 
-a { color: inherit; text-decoration: inherit; }
+img, video { display: block; max-width: 100%; }
+a { color: inherit; text-underline-offset: 3px; }
+ul { list-style: none; padding: 0; }
+
+:focus-visible { outline: 3px solid currentColor; outline-offset: 3px; border-radius: 4px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
